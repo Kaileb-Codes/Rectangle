@@ -5,7 +5,38 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    double length, width, perimeter, area;
+    char key;
+    int exit = 0;
+    while (exit < 1) {
+        std::cout << "What is the length?\n";
+        std::cin >> length;
+        // takes in length
+        if (length <= 0) {
+            std::cout << "Try again\n";
+        }
+        else {
+            std::cout << "What is the width?\n";
+            std::cin >> width;
+            //takes in width
+            if (width <= 0) {
+                std::cout << "Try again\n";
+            }
+            else {
+                //time to calculate the area and perimeter
+                perimeter = (length * 2) + (width * 2);
+                area = length * width;
+                std::cout << "The Perimeter is " << perimeter << "\n";
+                std::cout << "The Area is " << area << "\n";
+                std::cout << "Would you like to continue, (Y/N)?\n";
+                std::cin >> key;
+                if (key == 78 || key == 110) {
+                    exit++;
+                }
+
+            }
+        }
+    }
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
