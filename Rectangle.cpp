@@ -3,9 +3,22 @@
 
 #include <iostream>
 
+const int MIN = 0;
+const int MAX = 20;
 int main()
 {
-    std::cout << "Hello World!\n";
+    int i;
+    double celc;
+    i = MIN;
+    std::cout << "FAHRENHEIT TO CELSIUS TABLE\n";
+    while (i < MAX) {
+        celc = (i - 32) / 1.8;
+        std::cout.precision(3);
+        std::cout << i << "                                                       " << celc << "\n";
+        i++;
+    }
+    
+    
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
