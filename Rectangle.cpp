@@ -5,7 +5,53 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    int judge1, judge2, judge3,judge4, judge5;
+    double average;
+    int max = -1;
+    int min = 11;
+    std::cout << "What is the score of judge 1?\n";
+    std::cin >> judge1;
+    if (judge1 > max) {
+        max = judge1;
+    }
+    if (judge1 < min) {
+        min = judge1;
+    }
+    std::cout << "What is the score of judge 2?\n";
+    std::cin >> judge2;
+    if (judge2 > max) {
+        max = judge2;
+    }
+    if (judge2 < min) {
+        min = judge2;
+    }
+    std::cout << "What is the score of judge 3?\n";
+    std::cin >> judge3;
+    if (judge3 > max) {
+        max = judge3;
+    }
+    if (judge3 < min) {
+        min = judge3;
+    }
+    std::cout << "What is the score of judge 4?\n";
+    std::cin >> judge4;
+    if (judge4 > max) {
+        max = judge4;
+    }
+    if (judge4 < min) {
+        min = judge4;
+    }
+    std::cout << "What is the score of judge 5?\n";
+    std::cin >> judge5;
+    if (judge5 > max) {
+        max = judge5;
+    }
+    if (judge5 < min) {
+        min = judge5;
+    }
+    average = judge1 + judge2 + judge3 + judge4 + judge5 - min - max;
+    average = average / 3;
+    std::cout << "The average score is " << average;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
