@@ -5,7 +5,33 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    int rooms;
+    double price, feet, total, paint, labor;
+    double totalPaint = 0;
+    double totalLabor = 0;
+    int i = 0;
+    std::cout << "How many rooms are there?\n";
+    std::cin >> rooms;
+    std::cout << "How much does a gallon of paint cost?\n";
+    std::cin >> price;
+    while (i < rooms) {
+        std::cout << "How many square feet of wall space are in room " << i + 1 << "?\n";
+        std::cin >> feet;
+        paint = feet / 110;
+        labor = (feet / 110) * 8;
+        totalPaint = totalPaint + (paint * price);
+        totalLabor = totalLabor + (labor * 25);
+        i++;
+        if (i == rooms) {
+            std::cout << "You used " << totalPaint / price << " gallons of paint\n";
+            std::cout << "You needed " << totalLabor / 25 << " hours of work to do this job\n";
+            std::cout << "You spent $" << totalPaint << " on paint\n";
+            std::cout << "You spent $" << totalLabor << " on labor costs\n";
+            total = totalLabor + totalPaint;
+            std::cout << "You spent $" << total << " total\n";
+        }
+    }
+    
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
