@@ -5,7 +5,45 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    int num, crash, crash2;
+    int i = 0;
+    std::string name;
+    std::string name2;
+    std::cout << "How many regions?\n";
+    std::cin >> num;
+    while (i < num) {
+        if (i == 0) {
+            std::cout << "What is the name of the first region\n";
+            std::cin >> name;
+            std::cout << "How many crashes did it have?\n";
+            std::cin >> crash;
+            if (crash == 0) {
+                std::cout << "It must have at least 1 crash\n";
+            }
+            else {
+                i++;
+            }
+        }
+        else {
+            std::cout << "What is the name of the next region\n";
+            std::cin >> name2;
+            std::cout << "How many crashes did it have?\n";
+            std::cin >> crash2;
+            if (crash2 == 0) {
+                std::cout << "It must have at least 1 crash\n";
+            }
+            else if (crash2 < crash) {
+                name = name2;
+                crash = crash2;
+                i++;
+            }
+            else {
+                i++;
+            }
+        }
+        
+    }
+    std::cout << "The region with the fewest crashes is " << name << " and it had " << crash << " accidents";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
