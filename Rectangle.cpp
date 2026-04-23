@@ -11,7 +11,7 @@ int main()
     double celc;
     i = MIN;
     std::cout << "FAHRENHEIT TO CELSIUS TABLE\n";
-    while (i < MAX) {
+    while (i < MAX + 1) {
         celc = (i - 32) / 1.8;
         std::cout.precision(3);
         std::cout << i << "                                                       " << celc << "\n";
